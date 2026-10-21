@@ -1,7 +1,7 @@
 name: Shops
 version: '${project.version}'
 main: org.achymake.shops.Shops
-api-version: '26.2'
+api-version: '26.3'
 prefix: '${project.name}'
 depend:
   - Vault
@@ -36,6 +36,9 @@ permissions:
     default: op
   shops.command.shops:
     description: shops command
+    default: op
+  shops.command.shops.reload:
+    description: shops reload command
     default: op
   shops.event.join.update:
     description: shop command
