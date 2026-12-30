@@ -163,6 +163,7 @@ public final class Shops extends JavaPlugin {
         money,
         item,
         itemall,
+        exp,
         nothing
     }
     public enum RewardType {
@@ -170,6 +171,7 @@ public final class Shops extends JavaPlugin {
         money,
         item,
         command,
+        exp,
         nothing
     }
 }
